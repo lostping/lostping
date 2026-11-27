@@ -1,16 +1,36 @@
-👋 Hi, I’m @lostping!
+# Hi, I'm LostPing 👋
 
-I'm not a full-fledged developer.
-But I am an enthusiast who works on whatever is fun and useful to myself (and probably others).
-I really like to learn new stuff (the hard, self-taught way) and sharing my knowledge with other people.
-Knowledge must be free and for everyone!
+Monitoring expert and developer. I build tools that solve real problems in my
+everyday life (on Linux, macOS and Windows alike), and I share them because
+knowledge must be free and for everyone.
 
-To be honest, **I know my code sucks**. But _somehow_ my stuff works for me and some other people 😅
+I learn the hard, self-taught way.
+My code isn't always pretty, but it's built to work.
+
+## 🛠️ What I do
+
+- Monitoring: making sure nothing breaks unnoticed
+- Development: tools, services and apps that fill the gaps I run into
+- Infrastructure: from bare metal to virtual machines and containers
+- For fun: self-hosting with Docker/Podman
+
+## 🧰 Stack
+
+PHP · Rust · Python · PowerShell · Flutter/Dart · C#
+Docker · Linux · Windows · Networking
+
+## 📦 Some of my Projects
+
+- **[icingaweb2-module-runbooks](https://github.com/lostping/icingaweb2-module-runbooks)**: Adds Markdown runbooks to the Icinga DB host and service detail views
+- **[project-name](https://github.com/lostping/Flow.Launcher.Plugin.Kitty)**: KiTTY session launcher plugin for Flow Launcher
+- **[project-name](https://github.com/lostping/Flow.Launcher.Plugin.Heidi)**: Heidi session launcher plugin for Flow Launcher
+
+## 🤝 Contributing
 
 - If my stuff works for you: Cool!
-- If my stuff doesn't work for you: Sorry!
-- If you have better coding skills: Feel free to create a pull request with fixes and optimizations for any of my projects.
+- If it doesn't: Sorry! Feel free to open an issue.
+- If you have better coding skills: Pull requests with fixes and improvements
+  are always welcome, for any of my projects.
 
-Cheers
-
+Cheers,
 LostPing
