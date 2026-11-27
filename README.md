@@ -21,8 +21,8 @@ PHP · Rust · Golang · Scripting · Flutter/Dart · C# · Docker · Linux · W
 ## 📦 Some of my Projects
 
 - **[icingaweb2-module-runbooks](https://github.com/lostping/icingaweb2-module-runbooks)**: Adds Markdown runbooks to the Icinga DB host and service detail views
-- **[project-name](https://github.com/lostping/Flow.Launcher.Plugin.Kitty)**: KiTTY session launcher plugin for Flow Launcher
-- **[project-name](https://github.com/lostping/Flow.Launcher.Plugin.Heidi)**: Heidi session launcher plugin for Flow Launcher
+- **[Flow.Launcher.Plugin.Kitty](https://github.com/lostping/Flow.Launcher.Plugin.Kitty)**: KiTTY session launcher plugin for Flow Launcher
+- **[Flow.Launcher.Plugin.Heidi](https://github.com/lostping/Flow.Launcher.Plugin.Heidi)**: Heidi session launcher plugin for Flow Launcher
 
 ## 🤝 Contributing
 
