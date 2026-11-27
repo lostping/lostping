@@ -16,8 +16,7 @@ My code isn't always pretty, but it's built to work.
 
 ## 🧰 Stack
 
-PHP · Rust · Python · PowerShell · Flutter/Dart · C#
-Docker · Linux · Windows · Networking
+PHP · Rust · Golang · Scripting · Flutter/Dart · C# · Docker · Linux · Windows · Networking
 
 ## 📦 Some of my Projects
 
@@ -29,8 +28,8 @@ Docker · Linux · Windows · Networking
 
 - If my stuff works for you: Cool!
 - If it doesn't: Sorry! Feel free to open an issue.
-- If you have better coding skills: Pull requests with fixes and improvements
-  are always welcome, for any of my projects.
+- If you have better coding skills: Pull requests with fixes and improvements 
+are always welcome, for any of my projects.
 
 Cheers,
 LostPing
